@@ -9,7 +9,7 @@ version = '1.0.0'
 
 java {
     toolchain {
-        languageVersion = JavaLanguageVersion.of(17)
+        languageVersion = JavaLanguageVersion.of(21)
     }
 }
 
@@ -34,8 +34,8 @@ test {
     useJUnit()
     systemProperty 'file.encoding', 'UTF-8'
     systemProperty 'webdriver.driver', System.getenv('BROWSER') ?: 'chrome'
-    systemProperty 'webdriver.base.url', System.getenv('APP_BASE_URL') ?: 'http://localhost:5173'
-    systemProperty 'app.base.url', System.getenv('APP_BASE_URL') ?: 'http://localhost:5173'
+    systemProperty 'webdriver.base.url', System.getenv('APP_BASE_URL') ?: 'http://localhost:8081'
+    systemProperty 'app.base.url', System.getenv('APP_BASE_URL') ?: 'http://localhost:8081'
     testLogging {
         events 'PASSED', 'FAILED', 'SKIPPED'
         exceptionFormat 'FULL'
